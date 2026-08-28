@@ -1,0 +1,13 @@
+D:\Math Game with C#\bin\Debug\Math Game with C#.exe.config
+D:\Math Game with C#\bin\Debug\Math Game with C#.exe
+D:\Math Game with C#\bin\Debug\Math Game with C#.pdb
+D:\Math Game with C#\obj\Debug\Math Game with C#.csproj.AssemblyReference.cache
+D:\Math Game with C#\obj\Debug\Math_Game_with_C_.Form1.resources
+D:\Math Game with C#\obj\Debug\Math_Game_with_C_.Form2.resources
+D:\Math Game with C#\obj\Debug\Math_Game_with_C_.Form3.resources
+D:\Math Game with C#\obj\Debug\Math_Game_with_C_.Properties.Resources.resources
+D:\Math Game with C#\obj\Debug\Math Game with C#.csproj.GenerateResource.cache
+D:\Math Game with C#\obj\Debug\Math Game with C#.csproj.CoreCompileInputs.cache
+D:\Math Game with C#\obj\Debug\Math Game with C#.exe
+D:\Math Game with C#\obj\Debug\Math Game with C#.pdb
+D:\Math Game with C#\obj\Debug\Math Game with C#.exe.config
